@@ -1,2 +1,2 @@
-{"version":"0.9.11","url":"https://github.com/Latest64/yoake-releases/raw/618f8b82e118c8513c28f1eb60504ac670c1d92a/Yoake.exe","size":20676203,"sha512":"777178eaacf6db2cdb17193f39121b89ebe81c1192db4fe2a57ee96c3951b3b7040af8da705b9445203b7792edcd408cd2ad6b2985af065fc279eedac358e492","notes":["ゲームの中のコントローラー操作に、自作の「夜明けコントロール」を選べるようにしました。設定の「コントローラー」で選びます。はじめはControlifyのままです。「幻想的な空」を入れても、近くの町がくっきり見えるようにしました。"]}
-GCnp+pJks8GQJC/eejbBEgCuxwwwKYISjn0tIeYx9tISrHJidxQTTVzFZyxuUA+kGgRt9PU/HS5nuNSPhldDDA==
+{"version":"0.9.12","url":"https://github.com/Latest64/yoake-releases/raw/d6a654682ebe319e11dc7ac1b8bf70378a6c934a/Yoake.exe","size":20685931,"sha512":"87d1b3103f30dfd6d5fb73d749d18c4e5656b6de0417ac8b4c82627778918bc47aaf0b9c8c1ac39e462a2af698775955e8f261d18f06f8b8fe0e54709286d326","notes":["自作の遠景で、遠くの山と島がなめらかになり、滝が流れる水に見えるようにしました。ゲームの中でF9を押すと、遠景の重さを約1分で測れます。"]}
+rh9AjaC21Q77LYBvo/LYE/Ai6qn8EmslkUujqqNnkJuSyiLbvOMCuAERoVr8jGmgNBwWl/fYH6rsTF1dX4QPDQ==
