@@ -2,7 +2,7 @@
 
 影と遠くの景色が最初から入った、Windows用のMinecraft Java版ランチャーです。個人が作り、友達と遊ぶために配っています。
 
-**[Yoake.exeをダウンロード](https://github.com/Latest64/yoake-releases/raw/main/Yoake.exe)**
+**[Yoake.exeをダウンロード](https://github.com/yoakekobo/yoake-releases/raw/main/Yoake.exe)**
 
 ## 必要なもの
 
