@@ -1,2 +1,2 @@
-{"version":"0.9.17","url":"https://github.com/Latest64/yoake-releases/raw/65ada56832515705121f9049e9752931b32850ac/Yoake.exe","size":21031531,"sha512":"d029a23e90e83b706a40d80d56d67ded4df37bf379de0844a420f499f65d72dadf31d3824e3cb2e55c21c5c780a5c6c6655e64396ee99b6f11fe1aa43fc8220b","notes":["自動確認で、テストサーバーの計測の場所に移れなかったとき、その理由が結果に残るようになりました。"]}
-9Ev+Cl96huNmLTaJwP9mcfX7eFqpsFL7W4vt3hJzHNhcYT1YgxZBZ8xwHEOwR1Ek+HmhpA2apT7D6hLUov0+Aw==
+{"version":"0.9.18","url":"https://github.com/Latest64/yoake-releases/raw/151ac3fbabfb4c06dd7619e0c48a3e631117c0e4/Yoake.exe","size":21034091,"sha512":"5cd108f320d03aea5e87615926187fe81b53ea235e12ed3450d4707df913e7a08dfd127582a335bbab2f5a6393176944c9ad0c97e6fbe92ec1810586fa70d48b","notes":["自動確認が途中で止まる不具合と、テストサーバーの計測の場所へ移れない不具合を直しました。"]}
+cuhWzZEtuyEqqLPmzM16t9IBnIejsXyFqonMQnlyY8+qUG7jhkJ8f3XLrQYdT0/1NNFWHTxqLqpYPLfk8OQRBA==
